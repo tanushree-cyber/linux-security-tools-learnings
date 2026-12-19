@@ -1,16 +1,31 @@
-# linux-security-tools-learnings
-# Linux Security Tools Learning
 
-## About
-This repository contains my learning notes and practice work for the Cybersecurity and Ethical Hacking internship at Codomax Digital Solutions.
+# Cybersecurity Log Analyzer
 
-## Topics Covered
-- Linux Fundamentals
-- Basic Linux Commands
-- Cybersecurity Fundamentals
-- Security Tools Overview
-- Reconnaissance Concepts
-- Ethical Hacking Principles
+## Project Overview
+A Python-based cybersecurity tool that analyzes system log files and identifies suspicious failed login attempts.
 
-## Disclaimer
-All learning and practice activities are limited to authorized environments and educational purposes.
+## Features
+- Reads system log files.
+- Detects failed login attempts.
+- Identifies IP addresses.
+- Counts failed login attempts.
+- Displays suspicious login activity.
+
+## Technologies Used
+- Python 3
+- Regular Expressions
+- Collections Module
+- GitHub
+
+## Project Files
+- log_analyzer.py
+- sample.log
+
+## How It Works
+The tool reads sample.log and analyzes failed password entries. It counts attempts from each IP address and displays the results.
+
+## Project Purpose
+This project demonstrates basic defensive cybersecurity log analysis.
+
+## Author
+Cybersecurity Student
